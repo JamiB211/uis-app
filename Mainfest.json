@@ -1,0 +1,15 @@
+{
+  "name": "UIS - Universal Intelligence System",
+  "short_name": "UIS",
+  "start_url": "/uis-app/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#E8743B",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
