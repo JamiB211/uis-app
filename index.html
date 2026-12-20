@@ -37,7 +37,12 @@ nav .active{color:#E8743B}
 </style>
 </head>
 <body>
-
+  
+<script>
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
 <header>
 <div class="logo">UIS <span>• Universal App</span></div>
 <div class="bell">🔔</div>
