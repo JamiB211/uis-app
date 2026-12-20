@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UIS App</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
+body{background:#000;color:#F5F5F5;padding-bottom:90px}
+header{position:sticky;top:0;background:#000;padding:16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E1E1E;z-index:10}
+.logo{font-size:26px;font-weight:900;color:#E8743B}
+.logo span{color:#fff;font-size:13px;font-weight:400}
+.bell{background:#0B0B0B;border:1px solid #1E1E1E;padding:8px 12px;border-radius:20px;font-size:18px}
+.hero{margin:16px;background:linear-gradient(135deg,#7A2A0E,#E8743B);padding:22px;border-radius:20px}
+.hero h1{font-size:26px;line-height:1.2}
+.hero p{margin-top:8px;opacity:.9;font-size:14px}
+.hero button{margin-top:14px;background:#000;color:#fff;border:none;padding:12px 18px;border-radius:30px;font-weight:700}
+.search{margin:0 16px;background:#0B0B0B;border:1px solid #1E1E1E;padding:14px;border-radius:30px;color:#8A8A8A}
+.menu{display:flex;gap:10px;padding:16px;overflow-x:auto}
+.menu div{background:#0B0B0B;border:1px solid #1E1E1E;padding:10px 16px;border-radius:20px;white-space:nowrap;font-size:14px}
+.menu .active{background:#E8743B;color:#000;font-weight:700;border-color:#E8743B}
+.card{margin:0 16px 16px;background:#0B0B0B;border:1px solid #1E1E1E;border-radius:18px;overflow:hidden}
+.card-img{height:170px;background:linear-gradient(45deg,#1a1a1a,#333);display:flex;align-items:center;justify-content:center;font-size:60px}
+.card-body{padding:14px}
+.card-body h3{font-size:17px}
+.card-body p{color:#8A8A8A;font-size:13px;margin:6px 0}
+.price{color:#FFD23D;font-weight:800;font-size:18px}
+.btns{display:flex;gap:10px;margin-top:12px}
+.btns button{flex:1;padding:11px;border-radius:12px;border:none;font-weight:700}
+.buy{background:#E8743B;color:#fff}
+.chat{background:#1E1E1E;color:#fff}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0B0B0B;border-top:1px solid #1E1E1E;display:flex;justify-content:space-around;padding:12px 0}
+nav div{text-align:center;font-size:12px;color:#8A8A8A}
+nav .active{color:#E8743B}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">UIS <span>• Universal App</span></div>
+<div class="bell">🔔</div>
+</header>
+
+<div class="hero">
+<h1>Barka da zuwa<br>UIS App 👋</h1>
+<p>Komai a wuri daya. Mai sauki, mai sauri, mai kyau.</p>
+<button>Fara Yanzu →</button>
+</div>
+
+<div class="search">🔍 Nemo a UIS...</div>
+
+<div class="menu">
+<div class="active">Duka</div><div>Sabbi</div><div>Mafi Shahara</div><div>Kusa da Kai</div><div>Kyauta</div>
+</div>
+
+<div class="card">
+<div class="card-img">📱</div>
+<div class="card-body">
+<h3>UIS Premium Pack ✔</h3>
+<p>Jos • An tabbatar • Yanzu</p>
+<div class="price">₦15,000</div>
+<div class="btns"><button class="buy">Saya Yanzu</button><button class="chat">Saƙo</button></div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-img">🎧</div>
+<div class="card-body">
+<h3>Headset Mai Kyau ✔</h3>
+<p>Jos • An tabbatar • Sa'a 1 da ta wuce</p>
+<div class="price">₦8,500</div>
+<div class="btns"><button class="buy">Saya Yanzu</button><button class="chat">Saƙo</button></div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-img">👟</div>
+<div class="card-body">
+<h3>Sneakers Na Gaske</h3>
+<p>Jos • Sabo • Jiya</p>
+<div class="price">₦22,000</div>
+<div class="btns"><button class="buy">Saya Yanzu</button><button class="chat">Saƙo</button></div>
+</div>
+</div>
+
+<nav>
+<div class="active">🏠<br>Gida</div>
+<div>🔍<br>Nemo</div>
+<div>➕<br>Saka</div>
+<div>💬<br>Saƙo</div>
+<div>👤<br>Ni</div>
+</nav>
+
+</body>
+</html>
